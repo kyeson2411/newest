@@ -1,0 +1,19 @@
+================================================================================
+⚠️ NOTICE: OLD FILE - DO NOT USE
+================================================================================
+
+The file "sample_data.sql" in this folder is the OLD VERSION.
+
+It contains Manila-based data and is no longer used.
+
+✅ USE THIS INSTEAD: New_data_sample.sql
+   - All Polomolok, South Cotabato content
+   - Updated and maintained
+   - Perfect for your presentation
+
+This notice file was created to prevent confusion.
+
+The old sample_data.sql file is kept only for reference purposes.
+
+DATE: November 8, 2025
+================================================================================
